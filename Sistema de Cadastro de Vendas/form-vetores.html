@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="vetor.css">
+    <title>Cadastro de Vendas</title>
+</head>
+<body>
+    <div class="main-container">
+        <h1>Cadastro de Vendas</h1>
+        
+        <div class="form-container">
+            <input type="text" id="vendedor" placeholder="Nome do vendedor">
+            <input type="number" id="valorVenda" placeholder="Valor da venda" step="0.01">
+            <button class="btn-cadastrar" onclick="cadastrarVenda()">Cadastrar</button>
+        </div>
+
+        <div class="button-group-global">
+            <button class="btn-secundario" onclick="removerUltimaVenda()">Remover Última</button>
+            <button class="btn-limpar" onclick="limparTudo()">Limpar Tudo</button>
+        </div>
+
+        <h2>Lista de Vendas</h2>
+        
+        <div class="tabela-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Vendedor</th>
+                        <th>Valor</th>
+                        <th>Desconto</th>
+                        <th>Valor Final</th>
+                        <th>Data</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+                <tbody id="listaVendas">
+                    </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="vetor.js"></script>
+</body>
+</html>
